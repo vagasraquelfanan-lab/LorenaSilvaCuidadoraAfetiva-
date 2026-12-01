@@ -53,6 +53,15 @@
       "servico": "cuidado",
       "criancas": 1,
       "confirmadoEm": "2026-12-01T19:53:14.477Z"
+    },
+    {
+      "id": "uligek6",
+      "data": "2027-01-02",
+      "inicio": 8,
+      "horas": 6,
+      "servico": "cuidado",
+      "criancas": 1,
+      "confirmadoEm": "2026-12-01T19:54:14.488Z"
     }
   ],
   "recusados": [
