@@ -8,6 +8,15 @@
       "servico": "cuidado",
       "criancas": 1,
       "confirmadoEm": "2026-10-31T21:31:13.949Z"
+    },
+    {
+      "id": "1rvkuq8",
+      "data": "2026-12-24",
+      "inicio": 7,
+      "horas": 12,
+      "servico": "cuidado",
+      "criancas": 1,
+      "confirmadoEm": "2026-12-01T19:41:49.007Z"
     }
   ],
   "recusados": [
