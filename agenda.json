@@ -35,6 +35,15 @@
       "servico": "cuidado",
       "criancas": 1,
       "confirmadoEm": "2026-12-01T19:49:34.027Z"
+    },
+    {
+      "id": "ce0n403",
+      "data": "2026-12-31",
+      "inicio": 7,
+      "horas": 12,
+      "servico": "cuidado",
+      "criancas": 1,
+      "confirmadoEm": "2026-12-01T19:52:20.617Z"
     }
   ],
   "recusados": [
