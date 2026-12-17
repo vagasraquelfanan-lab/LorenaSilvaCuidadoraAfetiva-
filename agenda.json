@@ -188,6 +188,15 @@
       "servico": "cuidado",
       "criancas": 1,
       "confirmadoEm": "2026-12-01T19:54:14.488Z"
+    },
+    {
+      "id": "ldxsl6d",
+      "data": "2027-01-09",
+      "inicio": 12,
+      "horas": 2,
+      "servico": "cuidado",
+      "criancas": 1,
+      "confirmadoEm": "2026-12-17T21:18:59.576Z"
     }
   ],
   "recusados": [
